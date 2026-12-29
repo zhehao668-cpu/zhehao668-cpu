@@ -116,8 +116,8 @@
 ```text
 SYNCED  //  2026-12-29 · AUTO-UPDATED VIA GITHUB ACTIONS
 
-  [01]  zhehao668-cpu/DSC5003-campus-lost-found   Python       Campus Lost & Found full-stack + SQLite eval
-  [02]  zhehao668-cpu/mini-games                  TypeScript   Afterlight (v4.1 PWA) & Echo in the Dark
+  [01]  zhehao668-cpu/mini-games                  TypeScript   Afterlight (v4.1 PWA) & Echo in the Dark
+  [02]  zhehao668-cpu/DSC5003-campus-lost-found   Python       Campus Lost & Found full-stack + SQLite eval
   [03]  zhehao668-cpu/family-travel-album         HTML         Interactive map album + Worker cloud sync
 ```
 <!-- DISPATCH:END -->
