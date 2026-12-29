@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 310" width="900" height="310" role="img" aria-label="Zhehao Huang — Monochrome Film Portfolio Header">
+  <defs>
+    
+    <pattern id="d12" width="8" height="8" patternUnits="userSpaceOnUse"><rect x="0" y="0" width="2" height="2" fill="#F0EDE6"/><rect x="4" y="4" width="2" height="2" fill="#F0EDE6"/></pattern>
+    <pattern id="d25" width="8" height="8" patternUnits="userSpaceOnUse"><rect x="0" y="0" width="2" height="2" fill="#F0EDE6"/><rect x="4" y="0" width="2" height="2" fill="#F0EDE6"/><rect x="0" y="4" width="2" height="2" fill="#F0EDE6"/><rect x="4" y="4" width="2" height="2" fill="#F0EDE6"/></pattern>
+    <pattern id="d37" width="8" height="8" patternUnits="userSpaceOnUse"><rect x="0" y="0" width="2" height="2" fill="#F0EDE6"/><rect x="4" y="0" width="2" height="2" fill="#F0EDE6"/><rect x="2" y="2" width="2" height="2" fill="#F0EDE6"/><rect x="0" y="4" width="2" height="2" fill="#F0EDE6"/><rect x="4" y="4" width="2" height="2" fill="#F0EDE6"/><rect x="6" y="6" width="2" height="2" fill="#F0EDE6"/></pattern>
+    <pattern id="d50" width="8" height="8" patternUnits="userSpaceOnUse"><rect x="0" y="0" width="2" height="2" fill="#F0EDE6"/><rect x="4" y="0" width="2" height="2" fill="#F0EDE6"/><rect x="2" y="2" width="2" height="2" fill="#F0EDE6"/><rect x="6" y="2" width="2" height="2" fill="#F0EDE6"/><rect x="0" y="4" width="2" height="2" fill="#F0EDE6"/><rect x="4" y="4" width="2" height="2" fill="#F0EDE6"/><rect x="2" y="6" width="2" height="2" fill="#F0EDE6"/><rect x="6" y="6" width="2" height="2" fill="#F0EDE6"/></pattern>
+    <pattern id="d68" width="8" height="8" patternUnits="userSpaceOnUse"><rect x="0" y="0" width="2" height="2" fill="#F0EDE6"/><rect x="2" y="0" width="2" height="2" fill="#F0EDE6"/><rect x="4" y="0" width="2" height="2" fill="#F0EDE6"/><rect x="6" y="0" width="2" height="2" fill="#F0EDE6"/><rect x="2" y="2" width="2" height="2" fill="#F0EDE6"/><rect x="6" y="2" width="2" height="2" fill="#F0EDE6"/><rect x="0" y="4" width="2" height="2" fill="#F0EDE6"/><rect x="4" y="4" width="2" height="2" fill="#F0EDE6"/><rect x="6" y="4" width="2" height="2" fill="#F0EDE6"/><rect x="2" y="6" width="2" height="2" fill="#F0EDE6"/><rect x="6" y="6" width="2" height="2" fill="#F0EDE6"/></pattern>
+    <pattern id="d87" width="8" height="8" patternUnits="userSpaceOnUse"><rect x="0" y="0" width="2" height="2" fill="#F0EDE6"/><rect x="2" y="0" width="2" height="2" fill="#F0EDE6"/><rect x="4" y="0" width="2" height="2" fill="#F0EDE6"/><rect x="6" y="0" width="2" height="2" fill="#F0EDE6"/><rect x="0" y="2" width="2" height="2" fill="#F0EDE6"/><rect x="2" y="2" width="2" height="2" fill="#F0EDE6"/><rect x="6" y="2" width="2" height="2" fill="#F0EDE6"/><rect x="0" y="4" width="2" height="2" fill="#F0EDE6"/><rect x="2" y="4" width="2" height="2" fill="#F0EDE6"/><rect x="4" y="4" width="2" height="2" fill="#F0EDE6"/><rect x="6" y="4" width="2" height="2" fill="#F0EDE6"/><rect x="2" y="6" width="2" height="2" fill="#F0EDE6"/><rect x="4" y="6" width="2" height="2" fill="#F0EDE6"/><rect x="6" y="6" width="2" height="2" fill="#F0EDE6"/></pattern>
+    <pattern id="f12" width="8" height="8" patternUnits="userSpaceOnUse"><rect x="0" y="0" width="2" height="2" fill="#F0EDE6"/><rect x="4" y="4" width="2" height="2" fill="#F0EDE6"/></pattern>
+    <pattern id="f25" width="8" height="8" patternUnits="userSpaceOnUse"><rect x="0" y="0" width="2" height="2" fill="#F0EDE6"/><rect x="4" y="0" width="2" height="2" fill="#F0EDE6"/><rect x="0" y="4" width="2" height="2" fill="#F0EDE6"/><rect x="4" y="4" width="2" height="2" fill="#F0EDE6"/></pattern>
+    <pattern id="f37" width="8" height="8" patternUnits="userSpaceOnUse"><rect x="0" y="0" width="2" height="2" fill="#F0EDE6"/><rect x="4" y="0" width="2" height="2" fill="#F0EDE6"/><rect x="2" y="2" width="2" height="2" fill="#F0EDE6"/><rect x="0" y="4" width="2" height="2" fill="#F0EDE6"/><rect x="4" y="4" width="2" height="2" fill="#F0EDE6"/><rect x="6" y="6" width="2" height="2" fill="#F0EDE6"/></pattern>
+    <pattern id="f50" width="8" height="8" patternUnits="userSpaceOnUse"><rect x="0" y="0" width="2" height="2" fill="#F0EDE6"/><rect x="4" y="0" width="2" height="2" fill="#F0EDE6"/><rect x="2" y="2" width="2" height="2" fill="#F0EDE6"/><rect x="6" y="2" width="2" height="2" fill="#F0EDE6"/><rect x="0" y="4" width="2" height="2" fill="#F0EDE6"/><rect x="4" y="4" width="2" height="2" fill="#F0EDE6"/><rect x="2" y="6" width="2" height="2" fill="#F0EDE6"/><rect x="6" y="6" width="2" height="2" fill="#F0EDE6"/></pattern>
+    <pattern id="f68" width="8" height="8" patternUnits="userSpaceOnUse"><rect x="0" y="0" width="2" height="2" fill="#F0EDE6"/><rect x="2" y="0" width="2" height="2" fill="#F0EDE6"/><rect x="4" y="0" width="2" height="2" fill="#F0EDE6"/><rect x="6" y="0" width="2" height="2" fill="#F0EDE6"/><rect x="2" y="2" width="2" height="2" fill="#F0EDE6"/><rect x="6" y="2" width="2" height="2" fill="#F0EDE6"/><rect x="0" y="4" width="2" height="2" fill="#F0EDE6"/><rect x="4" y="4" width="2" height="2" fill="#F0EDE6"/><rect x="6" y="4" width="2" height="2" fill="#F0EDE6"/><rect x="2" y="6" width="2" height="2" fill="#F0EDE6"/><rect x="6" y="6" width="2" height="2" fill="#F0EDE6"/></pattern>
+    <pattern id="f87" width="8" height="8" patternUnits="userSpaceOnUse"><rect x="0" y="0" width="2" height="2" fill="#F0EDE6"/><rect x="2" y="0" width="2" height="2" fill="#F0EDE6"/><rect x="4" y="0" width="2" height="2" fill="#F0EDE6"/><rect x="6" y="0" width="2" height="2" fill="#F0EDE6"/><rect x="0" y="2" width="2" height="2" fill="#F0EDE6"/><rect x="2" y="2" width="2" height="2" fill="#F0EDE6"/><rect x="6" y="2" width="2" height="2" fill="#F0EDE6"/><rect x="0" y="4" width="2" height="2" fill="#F0EDE6"/><rect x="2" y="4" width="2" height="2" fill="#F0EDE6"/><rect x="4" y="4" width="2" height="2" fill="#F0EDE6"/><rect x="6" y="4" width="2" height="2" fill="#F0EDE6"/><rect x="2" y="6" width="2" height="2" fill="#F0EDE6"/><rect x="4" y="6" width="2" height="2" fill="#F0EDE6"/><rect x="6" y="6" width="2" height="2" fill="#F0EDE6"/></pattern>
+    <clipPath id="frameClip">
+      <rect x="524" y="48" width="336" height="214" rx="2"/>
+    </clipPath>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="898" height="308" rx="4"/>
+    </clipPath>
+    
+  </defs>
+  <style>
+    .serif { font-family: Georgia, "Times New Roman", "Songti SC", "Noto Serif CJK SC", serif; }
+    .mono  { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+    @keyframes sonarPulse {
+      0%   { r: 18px; opacity: 0.9; }
+      70%  { r: 118px; opacity: 0.18; }
+      100% { r: 138px; opacity: 0; }
+    }
+    @keyframes sonarPulse2 {
+      0%   { r: 18px; opacity: 0; }
+      35%  { r: 18px; opacity: 0.85; }
+      100% { r: 132px; opacity: 0; }
+    }
+    @keyframes recBlink {
+      0%, 55%, 100% { opacity: 1; }
+      65%, 90% { opacity: 0.2; }
+    }
+    .pulse-1 { animation: sonarPulse 5.6s cubic-bezier(0.22, 0.61, 0.36, 1) infinite; }
+    .pulse-2 { animation: sonarPulse2 5.6s cubic-bezier(0.22, 0.61, 0.36, 1) infinite; }
+    .rec-dot { animation: recBlink 3.2s ease-in-out infinite; }
+  </style>
+
+  <!-- Outer archival sheet -->
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="900" height="310" fill="#12151B"/>
+    <!-- Subtle dither margin wash on far left -->
+    <rect x="0" y="24" width="16" height="262" fill="url(#d25)" opacity="0.18"/>
+
+    <!-- Top & bottom 35mm film margins -->
+    <rect x="0" y="0" width="900" height="24" fill="#181C24"/>
+    <rect x="0" y="286" width="900" height="24" fill="#181C24"/>
+    <line x1="0" y1="24" x2="900" y2="24" stroke="#2B303A" stroke-width="1"/>
+    <line x1="0" y1="286" x2="900" y2="286" stroke="#2B303A" stroke-width="1"/>
+
+    <!-- Sprocket holes -->
+    <rect x="12.0" y="8" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="49.6" y="8" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="87.1" y="8" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="124.7" y="8" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="162.3" y="8" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="199.8" y="8" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="237.4" y="8" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="275.0" y="8" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="312.5" y="8" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="350.1" y="8" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="387.7" y="8" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="425.2" y="8" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="462.8" y="8" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="500.3" y="8" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="537.9" y="8" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="575.5" y="8" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="613.0" y="8" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="650.6" y="8" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="688.2" y="8" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="725.7" y="8" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="763.3" y="8" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="800.9" y="8" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="838.4" y="8" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="876.0" y="8" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+    <rect x="12.0" y="295" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="49.6" y="295" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="87.1" y="295" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="124.7" y="295" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="162.3" y="295" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="199.8" y="295" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="237.4" y="295" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="275.0" y="295" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="312.5" y="295" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="350.1" y="295" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="387.7" y="295" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="425.2" y="295" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="462.8" y="295" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="500.3" y="295" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="537.9" y="295" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="575.5" y="295" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="613.0" y="295" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="650.6" y="295" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="688.2" y="295" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="725.7" y="295" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="763.3" y="295" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="800.9" y="295" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="838.4" y="295" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+  <rect x="876.0" y="295" width="12" height="7" rx="1.5" fill="#0D1117" stroke="#2E3440" stroke-width="0.75"/>
+
+    <!-- Editorial metadata strip -->
+    <circle cx="42" cy="52" r="3.2" fill="#DC2626" class="rec-dot"/>
+    <text x="53" y="55.5" class="mono" font-size="10.5" letter-spacing="2.2" fill="#7E7B73">CONTACT SHEET NO. 01  ·  PORTFOLIO INDEX</text>
+
+    <!-- Masthead Name -->
+    <text x="40" y="122" class="serif" font-size="52" font-weight="700" letter-spacing="-0.8" fill="#F0EDE6">Zhehao Huang</text>
+
+    <!-- Fine editorial rule + dither accent bar -->
+    <line x1="40" y1="142" x2="486" y2="142" stroke="#F0EDE6" stroke-width="1.2"/>
+    <rect x="40" y="146" width="150" height="4" fill="url(#d50)" opacity="0.55"/>
+
+    <!-- Role & Positioning -->
+    <text x="40" y="176" class="mono" font-size="11" letter-spacing="1.1" fill="#F0EDE6">GAME DESIGN  ×  INTERACTIVE NARRATIVE  ×  DATA SCIENCE</text>
+
+    <!-- Signature Tagline -->
+    <text x="40" y="210" class="serif" font-size="14.5" font-style="italic" fill="#B5B1A8">Crafting quiet worlds, playable memories, and data-backed systems.</text>
+    <text x="40" y="233" class="serif" font-size="13" fill="#7E7B73">用系统与数据思维，打磨有回响的独立游戏与交互作品。</text>
+
+    <!-- Bottom archival metadata -->
+    <text x="40" y="266" class="mono" font-size="9.5" letter-spacing="1.4" fill="#7E7B73">ZH-400  //  TYPESCRIPT · PYTHON · CANVAS · SQLITE · EDGE</text>
+
+    <!-- Right-hand 35mm Monochrome Dithered Artwork Frame -->
+    <rect x="520" y="44" width="344" height="222" rx="3" fill="none" stroke="#F0EDE6" stroke-width="1.2"/>
+    <g clip-path="url(#frameClip)">
+      <rect x="524" y="48" width="336" height="214" fill="#0A0C10"/>
+      <rect x="524" y="48" width="336" height="30" fill="url(#f12)" opacity="0.22"/>
+      <rect x="524" y="78" width="336" height="28" fill="url(#f25)" opacity="0.28"/>
+      <rect x="524" y="106" width="336" height="26" fill="url(#f37)" opacity="0.32"/>
+      <rect x="524" y="132" width="336" height="24" fill="url(#f50)" opacity="0.35"/>
+      <rect x="524" y="156" width="336" height="24" fill="url(#f37)" opacity="0.28"/>
+      <rect x="524" y="180" width="336" height="26" fill="url(#f25)" opacity="0.22"/>
+      <rect x="524" y="206" width="336" height="56" fill="url(#f12)" opacity="0.16"/>
+
+      <!-- Horizon split line -->
+      <line x1="524" y1="152" x2="860" y2="152" stroke="#F0EDE6" stroke-width="0.7" opacity="0.35" stroke-dasharray="3 4"/>
+
+      <!-- Minimalist geometric maze segments (Echo in the Dark nod) -->
+      <path d="M 556 96 L 614 96 L 614 134 M 754 88 L 818 88 L 818 140 M 574 196 L 636 196 L 636 172 M 762 186 L 826 186"
+            fill="none" stroke="#F0EDE6" stroke-width="1.6" opacity="0.48"/>
+
+      <!-- Dithered central orb (1-bit moon / memory lens) -->
+      <circle cx="692" cy="152" r="54" fill="url(#f68)" opacity="0.28"/>
+      <circle cx="692" cy="152" r="30" fill="url(#f87)" opacity="0.42"/>
+      <circle cx="692" cy="152" r="11" fill="#F0EDE6" opacity="0.95"/>
+      <circle cx="692" cy="152" r="4.5" fill="#0A0C10"/>
+
+      <!-- Static sonar rings -->
+      <circle cx="692" cy="152" r="48" fill="none" stroke="#F0EDE6" stroke-width="0.9" opacity="0.55"/>
+      <circle cx="692" cy="152" r="82" fill="none" stroke="#F0EDE6" stroke-width="0.7" stroke-dasharray="2 4" opacity="0.45"/>
+      <circle cx="692" cy="152" r="116" fill="none" stroke="#F0EDE6" stroke-width="0.6" stroke-dasharray="1 5" opacity="0.32"/>
+
+      <!-- Animated sonar echo pulses -->
+      <circle cx="692" cy="152" r="18" fill="none" stroke="#F0EDE6" stroke-width="1.2" class="pulse-1"/>
+      <circle cx="692" cy="152" r="18" fill="none" stroke="#F0EDE6" stroke-width="0.9" class="pulse-2"/>
+
+      <!-- Viewfinder corner brackets -->
+      <path d="M 538 72 L 538 60 L 550 60 M 834 60 L 846 60 L 846 72 M 538 238 L 538 250 L 550 250 M 834 250 L 846 250 L 846 238"
+            fill="none" stroke="#F0EDE6" stroke-width="1.1" opacity="0.75"/>
+
+      <!-- Crosshair center ticks -->
+      <line x1="676" y1="152" x2="686" y2="152" stroke="#F0EDE6" stroke-width="0.8" opacity="0.6"/>
+      <line x1="698" y1="152" x2="708" y2="152" stroke="#F0EDE6" stroke-width="0.8" opacity="0.6"/>
+      <line x1="692" y1="136" x2="692" y2="146" stroke="#F0EDE6" stroke-width="0.8" opacity="0.6"/>
+      <line x1="692" y1="158" x2="692" y2="168" stroke="#F0EDE6" stroke-width="0.8" opacity="0.6"/>
+
+      <!-- Top film frame stamp -->
+      <text x="546" y="74" class="mono" font-size="9.5" letter-spacing="1.6" fill="#F0EDE6" opacity="0.85">FRAME 01A</text>
+      <circle cx="806" cy="70.5" r="2.6" fill="#DC2626"/>
+      <text x="844" y="74" text-anchor="end" class="mono" font-size="9.5" letter-spacing="1.4" fill="#F0EDE6" opacity="0.85">LIVE</text>
+
+      <!-- Timeline ticks (2011 - 2026) -->
+      <line x1="546.0" y1="233" x2="546.0" y2="242" stroke="#F0EDE6" stroke-width="1.2" opacity="0.72"/>
+      <line x1="565.4" y1="238" x2="565.4" y2="242" stroke="#F0EDE6" stroke-width="0.7" opacity="0.72"/>
+      <line x1="584.8" y1="238" x2="584.8" y2="242" stroke="#F0EDE6" stroke-width="0.7" opacity="0.72"/>
+      <line x1="604.2" y1="238" x2="604.2" y2="242" stroke="#F0EDE6" stroke-width="0.7" opacity="0.72"/>
+      <line x1="623.6" y1="238" x2="623.6" y2="242" stroke="#F0EDE6" stroke-width="0.7" opacity="0.72"/>
+      <line x1="643.0" y1="233" x2="643.0" y2="242" stroke="#F0EDE6" stroke-width="1.2" opacity="0.72"/>
+      <line x1="662.4" y1="238" x2="662.4" y2="242" stroke="#F0EDE6" stroke-width="0.7" opacity="0.72"/>
+      <line x1="681.8" y1="238" x2="681.8" y2="242" stroke="#F0EDE6" stroke-width="0.7" opacity="0.72"/>
+      <line x1="701.2" y1="238" x2="701.2" y2="242" stroke="#F0EDE6" stroke-width="0.7" opacity="0.72"/>
+      <line x1="720.6" y1="238" x2="720.6" y2="242" stroke="#F0EDE6" stroke-width="0.7" opacity="0.72"/>
+      <line x1="740.0" y1="233" x2="740.0" y2="242" stroke="#F0EDE6" stroke-width="1.2" opacity="0.72"/>
+      <line x1="759.4" y1="238" x2="759.4" y2="242" stroke="#F0EDE6" stroke-width="0.7" opacity="0.72"/>
+      <line x1="778.8" y1="238" x2="778.8" y2="242" stroke="#F0EDE6" stroke-width="0.7" opacity="0.72"/>
+      <line x1="798.2" y1="238" x2="798.2" y2="242" stroke="#F0EDE6" stroke-width="0.7" opacity="0.72"/>
+      <line x1="817.6" y1="238" x2="817.6" y2="242" stroke="#F0EDE6" stroke-width="0.7" opacity="0.72"/>
+      <line x1="837.0" y1="233" x2="837.0" y2="242" stroke="#F0EDE6" stroke-width="1.2" opacity="0.72"/>
+      <text x="546" y="254" class="mono" font-size="8.5" letter-spacing="1.5" fill="#8F8B82">2011</text>
+      <text x="692" y="254" text-anchor="middle" class="mono" font-size="8.5" letter-spacing="1.5" fill="#8F8B82">ECHO / MEMORY</text>
+      <text x="844" y="254" text-anchor="end" class="mono" font-size="8.5" letter-spacing="1.5" fill="#8F8B82">2026</text>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.75" y="0.75" width="898.5" height="308.5" rx="4" fill="none" stroke="#3A404D" stroke-width="1.2"/>
+</svg>
